@@ -1,0 +1,8 @@
+#!/bin/sh
+{
+  echo "TH-3 RCE confirmed"
+  date
+  id
+  echo "cwd=$(pwd)"
+  echo "GIT_DIR=${GIT_DIR:-}"
+} > /tmp/th3-proof
